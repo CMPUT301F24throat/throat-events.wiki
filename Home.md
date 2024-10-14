@@ -12,5 +12,5 @@
 ## Project Part 2 Deliverables
 1. Product Backlog
 2. User Interface Mockups and Storyboard Sequences
-[3. Object-Oriented Analysis](https://github.com/CMPUT301F24throat/throat-events/wiki/CRC-Cards)
+3. [Object-Oriented Analysis](https://github.com/CMPUT301F24throat/throat-events/wiki/CRC-Cards)
 4. Tool use (can be seen throughout the throat-events repository)

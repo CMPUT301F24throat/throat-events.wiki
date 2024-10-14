@@ -1,6 +1,5 @@
 # Welcome to the PickMe wiki
 
-***
 ## Team Members
 * Omar Kattan, Omar-Kattan-1 
 * Eric Dong, etdong 
@@ -10,6 +9,8 @@
 * Sophie Cabungcal, sophiacabungcal
 
 
-***
 ## Project Part 2 Deliverables
-
+1. Product Backlog
+2. User Interface Mockups and Storyboard Sequences
+3. Object-Oriented Analysis
+4. Tool use (can be seen throughout the throat-events repository)

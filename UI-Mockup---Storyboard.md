@@ -27,5 +27,6 @@
 ***
 
 # Administrator views
-![Admin Views](https://github.com/user-attachments/assets/189fdb91-2796-4abd-a986-f337d24d62f2)
+![Admin Views](https://github.com/user-attachments/assets/ce8aa5f3-30f8-42e0-9931-2a356eb23df3)
+
 

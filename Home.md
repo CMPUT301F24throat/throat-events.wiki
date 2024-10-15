@@ -1,12 +1,23 @@
-# Welcome to the PickMe wiki
+
+
+<img src="https://github.com/user-attachments/assets/2a8f9ef9-4a32-488a-b0d3-da95887127e4" width="500">
+
+# Welcome to the PickMe wiki!
+
+[Project Part 2 Deliverables](#project-part-2-deliverables)
+
 
 ## Team Members
-* Omar Kattan, Omar-Kattan-1 
-* Eric Dong, etdong 
-* Cole Mckay, Cole Cole-Mckay 
-* Ayub Ali, ImPlotting
-* Kenneth Agonoy, aesoji
-* Sophie Cabungcal, sophiacabungcal
+| Member | Github Username |
+| --------- | --------- |
+|Omar Kattan|Omar-Kattan-1|
+|Eric Dong|etdong|
+|Cole Mckay|Cole-Mckay|
+|Ayub Ali|ImPlotting|
+|Kenneth Agonoy|aesoji|
+|Sophie Cabungcal|sophiacabungcal|
+
+
 
 
 ## Project Part 2 Deliverables

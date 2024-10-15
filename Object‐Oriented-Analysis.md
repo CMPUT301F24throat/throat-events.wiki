@@ -70,7 +70,7 @@
 ### ProfileEditActivity 
 | Responsibilities | Collaborators |
 | --- | --- |
-| Displays the details of one's profile in its current status. | Profile | 
+| Displays the details of one's profile and its current status. | Profile | 
 | Receives user input for editing profile information. | ProfileControlelr |
 | Receives user input for confirming the edited information. | ProfileController | 
 
@@ -140,14 +140,14 @@
 | --- | --- |
 | Proceed with a random selection process for events. | EventController |
 | Manage a pool of entrants and draw selected participants. | EventController |
-| Replace entrants if previous entrants cancelled. | EventController |
+| Replace entrants if previous entrants cancel. | EventController |
 | Updates event status and informs entrants about selection or waitlist placement. | NotificationController |
 
 *** 
 
 ## OrganizerRole
 
-## OrganizerCapabilities
+### OrganizerCapabilities
 | Responsibilities | Collaborators |
 | --- | --- |
 | Create and manage events. | EventController |
@@ -177,9 +177,9 @@
 | --- | --- |
 | Manage user access to event registration. | EventController |
 | Manage QR scanning for event registration. | QRController | 
-| Manage profile based information. | ProfileController | 
+| Manage profile-based information. | ProfileController | 
 | Send confirmation and feedback for actions like event dates, registration, and cancellations. | NotificationController | 
-| Validates users registration to ensure they adhere to event rules. | EventActivity |
+| Validates user's registration to ensure they adhere to event rules. | EventActivity |
 
 
 

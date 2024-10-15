@@ -80,6 +80,7 @@
 | Updates the details of one's profile. | Profile | 
 | Provides access to profile information. | Profile |
 
+
 ### Profile
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -105,6 +106,12 @@
 | Processes the QR scan. | Event |
 | Finds the QR scan's associated event. | EventDB | 
 | Locates event based on QR Scanned. | EventActivity | 
+
+### QRScannerDB
+| Responsibilities | Collaborators |
+| --- | --- |
+| Stores and retrieves QR data. | Event |
+| Updates QR code information in the database. | QRScanner | 
 
 *** 
 
@@ -158,6 +165,8 @@
 
 *** 
 
+
+
 ## UserRole
 
 ### UserActivity 
@@ -181,7 +190,8 @@
 | Send confirmation and feedback for actions like event dates, registration, and cancellations. | NotificationController | 
 | Validates user's registration to ensure they adhere to event rules. | EventActivity |
 
-
-
-
-
+## UserDB
+| Responsibilities | Collaborators |
+| --- | --- |
+| Stores and retrieve user data (userName, emailAddress, contactNumber, and profilePicture). | Profile | 
+| Updates user information in the database. | | 

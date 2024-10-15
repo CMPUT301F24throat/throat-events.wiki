@@ -218,7 +218,7 @@
 
 *** 
 
-## Admin
+## AdminRole
 
 ### AdminCapabilities
 | Responsibilities | Collaborators |
@@ -257,4 +257,5 @@
 | Responsibilities | Collaborators |
 | --- | --- |
 | Stores and retrieves user data (userName, emailAddress, contactNumber, and profilePicture). | Profile | 
+| Stores notification preferences. | NotificationSystem | 
 | Updates user information in the database. | | 

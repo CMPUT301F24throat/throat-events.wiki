@@ -141,6 +141,11 @@
 | Stores and retrieves QR data within EventDB. | Event |
 | Updates QR code information in the database. | QRScanner | 
 
+### QRImageDB
+| Responsibilities | Collaborators |
+| --- | --- |
+| Generate a QR code if it dosen't exist yet then store it  | None |
+
 *** 
 
 ## NotificationSystem

@@ -19,9 +19,19 @@
 
 
 
-
 ## Project Part 2 Deliverables
 1. [Product Backlog](https://github.com/CMPUT301F24throat/throat-events/wiki/Product-Backlog)
 2. [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F24throat/throat-events/wiki/UI-Mockups-&-Storyboard-Sequences)
 3. [Object-Oriented Analysis](https://github.com/CMPUT301F24throat/throat-events/wiki/CRC-Cards)
 4. Tool use (can be seen throughout the throat-events repository)
+
+## Project Part 3 Deliverables
+1. [Code Base of Prototype](https://github.com/CMPUT301F24throat/throat-events.git)
+2. [Code Documentation](Someone insert this)
+3. [Test Cases]
+4. [UML Diagram]
+5. [Sprint Planning and Reviews]
+6. [Product Backlog](https://github.com/CMPUT301F24throat/throat-events/wiki/Product-Backlog)
+7. [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F24throat/throat-events/wiki/UI-Mockups-&-Storyboard-Sequences)
+8. Tool use (can be seen throughout the throat-events repository)
+

@@ -1,7 +1,13 @@
 # UI Mockups with annotations
 
 ### User View
-![User View (3)](https://github.com/user-attachments/assets/e953ae99-02c8-4e78-abec-bd056d6d2c81)
+![User View (3)](https://github.com/user-attachments/assets/c9654af0-c224-466d-b712-254aa984038b)
+
+![User View (4)](https://github.com/user-attachments/assets/7d5ce42b-54f2-4c36-8a3f-7527ef7cc899)
+
+![User View (5)](https://github.com/user-attachments/assets/18405e07-f621-4758-8617-d331d516a5d3)
+
+![User View (6)](https://github.com/user-attachments/assets/b06322c1-e8a6-4ddb-958b-c9755355b21d)
 
 ### Organizer View
 ![Organizer View (1)](https://github.com/user-attachments/assets/760c4e5c-9e82-4d41-920a-0a44aebca571)

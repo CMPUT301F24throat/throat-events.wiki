@@ -13,7 +13,9 @@
 # Storyboards
 
 ### User View
-![User View (2)](https://github.com/user-attachments/assets/db48977d-446f-40e5-ba1a-3d429701f1b1) (https://github.com/user-attachments/assets/2715be0f-9937-47ac-b042-047b1e9d7c7e)
+![User View (2)](https://github.com/user-attachments/assets/db48977d-446f-40e5-ba1a-3d429701f1b1) 
+
+![User View (3)](https://github.com/user-attachments/assets/2715be0f-9937-47ac-b042-047b1e9d7c7e)
 
 
 ### Organizer View

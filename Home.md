@@ -32,6 +32,6 @@
 4. [UML Diagram](https://github.com/CMPUT301F24throat/throat-events/wiki/UML-Diagram-Project-Part-3)
 5. [Sprint Planning and Reviews](https://github.com/CMPUT301F24throat/throat-events/wiki/Sprint-Planning)
 6. [Product Backlog](https://github.com/CMPUT301F24throat/throat-events/wiki/Product-Backlog)
-7. [User Interface Mockups and Storyboard Sequences](Someone Add the updated User interface for this checkpoint)
+7. [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F24throat/throat-events/wiki/UI-Mockups-&-Storyboard-Sequences)
 8. Tool use (can be seen throughout the throat-events repository)
 

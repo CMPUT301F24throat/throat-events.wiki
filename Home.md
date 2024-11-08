@@ -30,7 +30,7 @@
 2. [Code Documentation](Someone insert this)
 3. [Test Cases](https://github.com/CMPUT301F24throat/throat-events/tree/main/app/src/test/java/com/example/pickme)
 4. [UML Diagram]
-5. [Sprint Planning and Reviews] (https://github.com/CMPUT301F24throat/throat-events/wiki/Sprint-Planning)
+5. [Sprint Planning and Reviews](https://github.com/CMPUT301F24throat/throat-events/wiki/Sprint-Planning)
 6. [Product Backlog](https://github.com/CMPUT301F24throat/throat-events/wiki/Product-Backlog)
 7. [User Interface Mockups and Storyboard Sequences](Someone Add the updated User interface for this checkpoint)
 8. Tool use (can be seen throughout the throat-events repository)

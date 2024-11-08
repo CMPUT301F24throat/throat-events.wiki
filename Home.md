@@ -28,7 +28,7 @@
 ## Project Part 3 Deliverables
 1. [Code Base of Prototype](https://github.com/CMPUT301F24throat/throat-events.git)
 2. [Code Documentation](Someone insert this)
-3. [Test Cases]
+3. [Test Cases](https://github.com/CMPUT301F24throat/throat-events/tree/main/app/src/test/java/com/example/pickme)
 4. [UML Diagram]
 5. [Sprint Planning and Reviews]
 6. [Product Backlog](https://github.com/CMPUT301F24throat/throat-events/wiki/Product-Backlog)

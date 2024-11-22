@@ -1,31 +1,56 @@
-# UI Mockups with annotations
+# UI Mockups [Annotated]
 
 ### User View
-![User View (3)](https://github.com/user-attachments/assets/c9654af0-c224-466d-b712-254aa984038b)
+![Welcome  Annotated](https://github.com/user-attachments/assets/6a7ad368-9013-4dee-9217-6febfce69379)
 
-![User View (4)](https://github.com/user-attachments/assets/7d5ce42b-54f2-4c36-8a3f-7527ef7cc899)
+![User Profile  Annotated](https://github.com/user-attachments/assets/07f78dd3-ccb0-4993-ad09-1a80c11d8602)
 
-![User View (5)](https://github.com/user-attachments/assets/18405e07-f621-4758-8617-d331d516a5d3)
+![Event Scan   Join  Annotated](https://github.com/user-attachments/assets/7dc1ce74-b63f-4119-a6cb-81e9c6226a3a)
 
-![User View (6)](https://github.com/user-attachments/assets/b06322c1-e8a6-4ddb-958b-c9755355b21d)
+![My Inbox - User  Annotated](https://github.com/user-attachments/assets/1f580134-b044-4d6e-b36c-841637fffa6c)
 
-### Organizer View
-![Organizer View (1)](https://github.com/user-attachments/assets/760c4e5c-9e82-4d41-920a-0a44aebca571)
+
+### Organizer Views
+![My Events  Annotated  (1)](https://github.com/user-attachments/assets/c19bd310-13d8-4f4f-a0b9-97740c627cea)
+
+![Event Details  Annotated](https://github.com/user-attachments/assets/d81fdbfb-986c-4941-a973-a502b4729d6b)
+
+![Event Details 2  Annotated](https://github.com/user-attachments/assets/d46275cc-1a4a-4ab8-84ed-537bb910aee1)
+
+![Lottery Overview  Annotated](https://github.com/user-attachments/assets/d587c907-38f9-4358-815e-a46897a33e94)
 
 ### Admin Views
-![Admin Views_Annotated (2)](https://github.com/user-attachments/assets/b703757e-7269-4dce-aff7-faacd207443c)
+![Admin Tools  Annotated](https://github.com/user-attachments/assets/f53b949a-1f1b-4471-8c79-05eea8192c0e)
+
+![Admin Delete Dialogs](https://github.com/user-attachments/assets/3a9cb944-8eb8-4061-9c46-ca0138d32191)
+
+![Admin Event View  Annotated](https://github.com/user-attachments/assets/0b709455-16d5-4970-9929-45f5880356e3)
+
+![My Inbox - Admin  Annotated](https://github.com/user-attachments/assets/97d464f7-782d-427b-ab6f-4a6cb211416e)
+
 
 ***
 # Storyboards
 
-### User View
-![User View (2)](https://github.com/user-attachments/assets/db48977d-446f-40e5-ba1a-3d429701f1b1) 
+### App Overview
+![User Flow (1)](https://github.com/user-attachments/assets/090e5a00-8159-4949-8795-ec1495f50d56)
 
-![User View (3)](https://github.com/user-attachments/assets/2715be0f-9937-47ac-b042-047b1e9d7c7e)
+### Welcome
+![Welcomes](https://github.com/user-attachments/assets/d5a185c1-1fdc-4590-a50b-3997d8c7d217)
+
+### User Profile
+![Profile](https://github.com/user-attachments/assets/8b2c1b15-8b08-4bb6-954f-79efecc62130)
+
+### Event Registration
+![Scanner](https://github.com/user-attachments/assets/df6bc03a-33f7-48d8-b7ca-6a8c063eda98)
+
+### Notification
+![My Inbox](https://github.com/user-attachments/assets/cac27905-c76f-478c-a4bb-67ef07807d41)
+
+### Event Organizing & Lottery
+![My Events](https://github.com/user-attachments/assets/7a7f4c52-bf2f-4b22-9c70-c67a0cc42466)
+
+### Admin Tools
+![Admin Tools](https://github.com/user-attachments/assets/1cb647ee-b463-46c1-adb8-28a54d45832a)
 
 
-### Organizer View
-![Organizer View](https://github.com/user-attachments/assets/f660ffb1-e500-4a0c-8b8f-0a2210dc73fb)
-
-## Administrator View
-![Admin Views (3)](https://github.com/user-attachments/assets/cf3f3bbb-77d3-4904-b6c1-c1280256aa93)

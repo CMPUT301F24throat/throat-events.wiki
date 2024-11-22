@@ -1,4 +1,5 @@
 # UI Mockups [Annotated]
+[View UI Mockup on Figma](https://www.figma.com/design/pmE9ekHsMpx4jD2GDg2Dgx/CMPUT301-Mockup?node-id=93-1473&t=KDDUeeUdUsY7muJm-1)
 
 ### User View
 ![Welcome  Annotated](https://github.com/user-attachments/assets/6a7ad368-9013-4dee-9217-6febfce69379)
@@ -33,6 +34,7 @@
 
 ***
 # Storyboards
+[View Storyboard on Figma](https://www.figma.com/design/pmE9ekHsMpx4jD2GDg2Dgx/CMPUT301-Mockup?node-id=0-1&t=eqsn8AOBzERAz22u-1)
 ![Legend](https://github.com/user-attachments/assets/c050794b-987b-4664-8efa-8aec5043c1ba)
 
 ### App Overview

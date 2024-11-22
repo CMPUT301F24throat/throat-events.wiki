@@ -19,6 +19,7 @@
 
 ![Lottery Overview  Annotated](https://github.com/user-attachments/assets/d587c907-38f9-4358-815e-a46897a33e94)
 
+
 ### Admin Views
 ![Admin Tools  Annotated](https://github.com/user-attachments/assets/f53b949a-1f1b-4471-8c79-05eea8192c0e)
 
@@ -29,8 +30,10 @@
 ![My Inbox - Admin  Annotated](https://github.com/user-attachments/assets/97d464f7-782d-427b-ab6f-4a6cb211416e)
 
 
+
 ***
 # Storyboards
+![Legend](https://github.com/user-attachments/assets/c050794b-987b-4664-8efa-8aec5043c1ba)
 
 ### App Overview
 ![User Flow (1)](https://github.com/user-attachments/assets/090e5a00-8159-4949-8795-ec1495f50d56)

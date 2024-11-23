@@ -38,7 +38,7 @@
 ![Legend](https://github.com/user-attachments/assets/c050794b-987b-4664-8efa-8aec5043c1ba)
 
 ### App Overview
-![User Flow (1)](https://github.com/user-attachments/assets/090e5a00-8159-4949-8795-ec1495f50d56)
+![User Flow](https://github.com/user-attachments/assets/6ddd26eb-0581-47a7-a9b2-7dc82469bd0e)
 
 ### Welcome
 ![Welcomes](https://github.com/user-attachments/assets/d5a185c1-1fdc-4590-a50b-3997d8c7d217)
@@ -53,7 +53,7 @@
 ![My Inbox](https://github.com/user-attachments/assets/cac27905-c76f-478c-a4bb-67ef07807d41)
 
 ### Event Organizing & Lottery
-![My Events](https://github.com/user-attachments/assets/7a7f4c52-bf2f-4b22-9c70-c67a0cc42466)
+![My Events](https://github.com/user-attachments/assets/6c5f13a6-7ea2-4900-b299-19680ba51e8c)
 
 ### Admin Tools
 ![Admin Tools](https://github.com/user-attachments/assets/1cb647ee-b463-46c1-adb8-28a54d45832a)

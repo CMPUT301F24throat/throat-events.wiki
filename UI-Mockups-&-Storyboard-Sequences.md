@@ -14,6 +14,8 @@
 ### Organizer Views
 ![My Events  Annotated  (1)](https://github.com/user-attachments/assets/c19bd310-13d8-4f4f-a0b9-97740c627cea)
 
+![Edit Events  Annotated](https://github.com/user-attachments/assets/24be0899-0713-4bd3-8b6a-b0d56207ac05)
+
 ![Event Details  Annotated](https://github.com/user-attachments/assets/d81fdbfb-986c-4941-a973-a502b4729d6b)
 
 ![Event Details 2  Annotated](https://github.com/user-attachments/assets/d46275cc-1a4a-4ab8-84ed-537bb910aee1)
@@ -22,9 +24,9 @@
 
 
 ### Admin Views
-![Admin Tools  Annotated](https://github.com/user-attachments/assets/f53b949a-1f1b-4471-8c79-05eea8192c0e)
+![Admin Tools  Annotated](https://github.com/user-attachments/assets/5df88134-3df9-4d56-b643-079d093cf10b)
 
-![Admin Delete Dialogs](https://github.com/user-attachments/assets/3a9cb944-8eb8-4061-9c46-ca0138d32191)
+![Admin Delete Dialogs](https://github.com/user-attachments/assets/64ce41dc-a948-4c7c-8997-f92844a8dd5b)
 
 ![Admin Event View  Annotated](https://github.com/user-attachments/assets/0b709455-16d5-4970-9929-45f5880356e3)
 

@@ -5,8 +5,10 @@
 # Welcome to the PickMe wiki!
 
 [Project Part 2 Deliverables](#project-part-2-deliverables)
+
 [Project Part 3 Deliverables](#project-part-3-deliverables)
 
+[Project Part 4 Deliverables](#project-part-4-deliverables)
 
 ## Team Members
 | Member | Github Username |

@@ -5,6 +5,7 @@
 # Welcome to the PickMe wiki!
 
 [Project Part 2 Deliverables](#project-part-2-deliverables)
+[Project Part 3 Deliverables](#project-part-3-deliverables)
 
 
 ## Team Members
@@ -35,3 +36,4 @@
 7. [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F24throat/throat-events/wiki/UI-Mockups-&-Storyboard-Sequences)
 8. Tool use (Can be seen throughout the throat-events repository)
 
+## Project Part 4 Deliverables

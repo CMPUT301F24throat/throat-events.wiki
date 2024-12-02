@@ -43,7 +43,9 @@
 2. [Code Base of Prototype](https://github.com/CMPUT301F24throat/throat-events.git)
 3. Code Documentation - can be seen throughout files
 4. Test Cases - see com.example.pickme (test)
-5. Object-Oriented Design - see [UML]()
+5. Object-Oriented Design - see [UML](https://github.com/CMPUT301F24throat/throat-events/wiki/UML-Diagram)
 6. [Product Backlog](https://github.com/CMPUT301F24throat/throat-events/wiki/Product-Backlog)
 7. [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F24throat/throat-events/wiki/UI-Mockups-&-Storyboard-Sequences)
-8. Tool use (Can be seen throughout the throat-events repository)
+8. Sprint Planning and Reviews - see Product Backlog and changes made there
+9. Demo - in class demonstration
+10. Tool use (Can be seen throughout the throat-events repository)

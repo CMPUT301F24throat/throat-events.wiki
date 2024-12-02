@@ -1,6 +1,1 @@
-![CMPUT 301 Project Part #3 UML - Main UML Project Part 3 ](https://github.com/user-attachments/assets/000ea44c-6e51-4b44-9abd-474698f2e0ae)
-![CMPUT 301 Project Part #3 UML - Event](https://github.com/user-attachments/assets/29f47a78-c8da-423a-b962-e30d86ecef6d)
-![CMPUT 301 Project Part #3 UML - Notifications](https://github.com/user-attachments/assets/c16623cd-5b91-47b2-a857-12f5809625ac)
-![CMPUT 301 Project Part #3 UML - QR Code](https://github.com/user-attachments/assets/b7d2db5d-5ddc-4bd1-ae47-a7a555a989f1)
-![CMPUT 301 Project Part #3 UML - User](https://github.com/user-attachments/assets/0bc0464c-81d3-4c20-805a-5c81e3168cb8)
-![CMPUT 301 Project Part #3 UML - Image](https://github.com/user-attachments/assets/ed08f6e7-f868-4b5f-b0f3-bd48440e652b)
+![Main App UML drawio](https://github.com/user-attachments/assets/65b32e11-7c56-48f0-998d-2faa65f5911f)

@@ -2,37 +2,35 @@
 [View UI Mockup on Figma](https://www.figma.com/design/pmE9ekHsMpx4jD2GDg2Dgx/CMPUT301-Mockup?node-id=93-1473&t=KDDUeeUdUsY7muJm-1)
 
 ### User View
-![Welcome  Annotated](https://github.com/user-attachments/assets/6a7ad368-9013-4dee-9217-6febfce69379)
+![Welcome  Annotated](https://github.com/user-attachments/assets/b6e32b9c-15e7-44c9-aec9-532b528b9e54)
 
-![User Profile  Annotated](https://github.com/user-attachments/assets/07f78dd3-ccb0-4993-ad09-1a80c11d8602)
+![User Profile  Annotated](https://github.com/user-attachments/assets/f579bc8b-b778-4c87-9401-858f9c3819df)
 
-![Event Scan   Join  Annotated](https://github.com/user-attachments/assets/7dc1ce74-b63f-4119-a6cb-81e9c6226a3a)
+![My Inbox - User  Annotated](https://github.com/user-attachments/assets/ee2ed452-d296-44df-be2e-1a1f6be3b313)
 
-![My Inbox - User  Annotated](https://github.com/user-attachments/assets/1f580134-b044-4d6e-b36c-841637fffa6c)
+![Event Scan   Join  Annotated](https://github.com/user-attachments/assets/4a987532-832e-4753-9fd4-69cab2e24a70)
 
 
 ### Organizer Views
-![My Events  Annotated  (1)](https://github.com/user-attachments/assets/c19bd310-13d8-4f4f-a0b9-97740c627cea)
+![My Events  Annotated](https://github.com/user-attachments/assets/78392ae8-164d-4f43-971d-0fd8ffedef28)
 
-![Edit Events  Annotated](https://github.com/user-attachments/assets/24be0899-0713-4bd3-8b6a-b0d56207ac05)
+![Edit Events  Annotated](https://github.com/user-attachments/assets/474390d5-f6a5-48f4-b42a-5195199c6ebc)
 
-![Event Details  Annotated](https://github.com/user-attachments/assets/d81fdbfb-986c-4941-a973-a502b4729d6b)
+![Event Details  Annotated](https://github.com/user-attachments/assets/6bb2ea87-287c-4421-b0c0-fe5b8d9350e9)
 
-![Event Details 2  Annotated](https://github.com/user-attachments/assets/d46275cc-1a4a-4ab8-84ed-537bb910aee1)
+![Event Details 2  Annotated](https://github.com/user-attachments/assets/06cbae65-119d-493d-b37e-ff3060da7f89)
 
-![Lottery Overview  Annotated](https://github.com/user-attachments/assets/d587c907-38f9-4358-815e-a46897a33e94)
+![Lottery Overview  Annotated](https://github.com/user-attachments/assets/2280b2cf-1a1e-48e5-83b1-30c01426b20e)
 
 
 ### Admin Views
-![Admin Tools  Annotated](https://github.com/user-attachments/assets/5df88134-3df9-4d56-b643-079d093cf10b)
+![Admin Delete Dialogs](https://github.com/user-attachments/assets/e79f5729-2224-49df-83da-ce35731d98bc)
 
-![Admin Delete Dialogs](https://github.com/user-attachments/assets/64ce41dc-a948-4c7c-8997-f92844a8dd5b)
+![Admin Event View  Annotated](https://github.com/user-attachments/assets/b45d74f0-defc-48cf-834a-b93d5a3e564b)
 
-![Admin Event View  Annotated](https://github.com/user-attachments/assets/0b709455-16d5-4970-9929-45f5880356e3)
+![Admin Tools  Annotated](https://github.com/user-attachments/assets/4be2a3dc-f53a-4571-95c9-d492b7f3f60d)
 
-![My Inbox - Admin  Annotated](https://github.com/user-attachments/assets/97d464f7-782d-427b-ab6f-4a6cb211416e)
-
-
+![My Inbox - Admin  Annotated](https://github.com/user-attachments/assets/a1c4e330-ebd0-42fb-93e1-1e6a7f8867d9)
 
 ***
 # Storyboards
